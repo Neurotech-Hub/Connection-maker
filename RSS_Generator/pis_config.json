@@ -1,0 +1,261 @@
+[
+  {
+    "name": "Linda J. Richards",
+    "author_query": "Richards LJ[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Camillo Padoa-Schioppa",
+    "author_query": "Padoa-Schioppa C[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Valeria Cavalli",
+    "author_query": "Cavalli V[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Adam Kepecs",
+    "author_query": "Kepecs A[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Timothy E. Holy",
+    "author_query": "Holy TE[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Harrison Gabel",
+    "author_query": "Gabel H[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Yao Chen",
+    "author_query": "Chen Y[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Thomas Papouin",
+    "author_query": "Papouin T[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Qingyun (Tristan) Li",
+    "author_query": "Li Q[au] OR Li QT[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Jason Yi",
+    "author_query": "Yi J[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Martha Bagnall",
+    "author_query": "Bagnall M[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Tom Franken",
+    "author_query": "Franken T[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Geoffrey Goodhill",
+    "author_query": "Goodhill G[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Hysell Oviedo",
+    "author_query": "Oviedo H[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Gaia Tavoni",
+    "author_query": "Tavoni G[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Edward Han",
+    "author_query": "Han EK[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Cheng Huang",
+    "author_query": "Huang Cheng[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Ilya Monosov",
+    "author_query": "Monosov I[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Paul Taghert",
+    "author_query": "Taghert P[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Paul Shaw",
+    "author_query": "Shaw P[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Lawrence Salkoff",
+    "author_query": "Salkoff L[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Lawrence Snyder",
+    "author_query": "Snyder L[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "David Van Essen",
+    "author_query": "Van Essen D[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Karen O'Malley",
+    "author_query": "\"O'Malley K\"[au] OR OMalley K[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Michael Nonet",
+    "author_query": "Nonet M[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Guoyan Zhao",
+    "author_query": "Zhao G[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Andreas Burkhalter",
+    "author_query": "Burkhalter A[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Amy Bauernfeind",
+    "author_query": "Bauernfeind A[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Krikor Dikranian",
+    "author_query": "Dikranian K[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Kristen Prufrock",
+    "author_query": "Prufrock K[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Ashley Morhardt",
+    "author_query": "Morhardt A[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Anthony Pappas",
+    "author_query": "Pappas A[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Baron Chanda",
+    "author_query": "Chanda B[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Robert Gereau",
+    "author_query": "Gereau R[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Tamara Hershey",
+    "author_query": "Hershey T[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Jonathan Kipnis",
+    "author_query": "Kipnis J[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  },
+  {
+    "name": "Joel Perlmutter",
+    "author_query": "Perlmutter J[au]",
+    "filters": "AND Washington University[ad]",
+    "items_displayed": 100,
+    "enabled": true
+  }
+]

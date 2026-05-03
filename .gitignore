@@ -121,9 +121,12 @@ dmypy.json
 
 # Project-specific
 *.csv
-*.json
-pi_pubmed_rss.json
 pi_pubmed_rss_from_json.csv
+# Keep data/ JSON files tracked — ignore only generated/secret files
+data/connection_maker.db
+data/nth_raw_crawl.json
+# Never commit the RSS_Generator output directly (copy to data/ instead)
+RSS_Generator/pi_pubmed_rss.json
 .DS_Store
 *.swp
 *.swo

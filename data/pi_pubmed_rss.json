@@ -1,0 +1,1223 @@
+[
+  {
+    "pi_id": "richards_lj_washu",
+    "name": "Linda J. Richards",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Richards LJ[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1VE-4vX3y68XgYEvIm4EbwJm9QRTuAnEo3a_TlTBlz8Mjc8Q-J/?limit=100&utm_campaign=pubmed-2&fc=20260502181156",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "padoaschioppa_c_washu",
+    "name": "Camillo Padoa-Schioppa",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Padoa-Schioppa C[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1T_hRitDi640TOZfW4EeTw4g6Hl8vsHzVZoj5OD_077yI1lQLQ/?limit=100&utm_campaign=pubmed-2&fc=20260502181200",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "cavalli_v_washu",
+    "name": "Valeria Cavalli",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Cavalli V[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1RMSezfb-YLoPE88imT3F0MwON8hIW0Dq_R2XnC8A5od8DYc78/?limit=100&utm_campaign=pubmed-2&fc=20260502181203",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "kepecs_a_washu",
+    "name": "Adam Kepecs",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Kepecs A[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1nCmaYatDJZRUy0gaAjsje1GLGqndpeKBmBpLgz2j-TLtLnglN/?limit=100&utm_campaign=pubmed-2&fc=20260502181207",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "holy_te_washu",
+    "name": "Timothy E. Holy",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Holy TE[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1BKD3NT7c-BF2NUGM4cJQzJ_JpOLMpZCMHJYvDOWDd808_ioNo/?limit=100&utm_campaign=pubmed-2&fc=20260502181210",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "gabel_h_washu",
+    "name": "Harrison Gabel",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Gabel H[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1DcWN_5iVm-9o2Vbl_bixE6-xwoaq8c7lXjV4t4F57Y3LVzMNY/?limit=100&utm_campaign=pubmed-2&fc=20260502181213",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "chen_y_washu",
+    "name": "Yao Chen",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Chen Y[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1Pa-S93G_STezQfbZV_30K_BRGzEDigEEYdaH4P7CDfM5cMMzr/?limit=100&utm_campaign=pubmed-2&fc=20260502181217",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "papouin_t_washu",
+    "name": "Thomas Papouin",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Papouin T[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/18E289OhM5usk7yF4WItWJ4k7qrSin6IGkuoR7X0XfO1rt5cqC/?limit=100&utm_campaign=pubmed-2&fc=20260502181220",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "li_qt_washu",
+    "name": "Qingyun (Tristan) Li",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Li Q[au] OR Li QT[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1XIG91fZAX3hz2osn8m6bfiowyhnGMkIydlpCdkXA4mHmUi1BM/?limit=100&utm_campaign=pubmed-2&fc=20260502181223",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "yi_j_washu",
+    "name": "Jason Yi",
+    "institution": "Washington University in St. Louis",
+    "department": "Biomedical Engineering",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Yi J[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1vkCYaq0ZPJsG0ZSEEdvRKHneM7xatJ-lWJdZdL5fizUahqkVa/?limit=100&utm_campaign=pubmed-2&fc=20260502181227",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "bagnall_m_washu",
+    "name": "Martha Bagnall",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Bagnall M[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1ZWpZi9Yhlg5VSF3U136ays_lyCWUIiyJEH19afv-muOOlkkex/?limit=100&utm_campaign=pubmed-2&fc=20260502181230",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "franken_t_washu",
+    "name": "Tom Franken",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Franken T[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1Z_Vb6O_Iw-Pib5DqFxUflEj1CMLGQn6YVP8SEAaHYqTVw49Ae/?limit=100&utm_campaign=pubmed-2&fc=20260502181233",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "goodhill_g_washu",
+    "name": "Geoffrey Goodhill",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Goodhill G[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1j7KIQXkY7KBduampkhBkrERufG9FjodNzyWdlNcO6YoDD1sQA/?limit=100&utm_campaign=pubmed-2&fc=20260502181236",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "oviedo_h_washu",
+    "name": "Hysell Oviedo",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Oviedo H[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1JQQeuV-YyIzoESWJi3wXzskwkMZ3CpdoheHp3kBEWWfMgT5Oc/?limit=100&utm_campaign=pubmed-2&fc=20260502181239",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "tavoni_g_washu",
+    "name": "Gaia Tavoni",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Tavoni G[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/12YY5Cbua67POkTiFJCNovWCgyEwp9npfUtNEw28Mb9OS0OkD0/?limit=100&utm_campaign=pubmed-2&fc=20260502181242",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "han_e_washu",
+    "name": "Edward Han",
+    "institution": "Washington University in St. Louis",
+    "department": "Biomedical Engineering",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Han E[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/12QQbiNmM99gUQGvUZZ_UusVH1kBC71eJ2ds4QZ3IBHRlZxgA-/?limit=100&utm_campaign=pubmed-2&fc=20260502201009",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "huang_c_washu",
+    "name": "Cheng Huang",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Huang C[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1JGmIQAFk1rwWD3LY89Dh5UPOttM2slUcYXSV0nqYVRq1vX1ca/?limit=100&utm_campaign=pubmed-2&fc=20260502201113",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "monosov_i_washu",
+    "name": "Ilya Monosov",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Monosov I[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1v5II_oTXe3RRZ7NS0Ni5tWMlOecAtruMHOoQ15Xfur8G_dE02/?limit=100&utm_campaign=pubmed-2&fc=20260502181252",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "taghert_p_washu",
+    "name": "Paul Taghert",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Taghert P[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1pgb2V6RYPeHhWpg-w9BKvlm-7vq_hN3mVRY2xbBxZZR7ibgzZ/?limit=100&utm_campaign=pubmed-2&fc=20260502181256",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "shaw_p_washu",
+    "name": "Paul Shaw",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Shaw P[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1TEH1tG6NHxw9l26VEd5n1ci2ucBb5T4WOFHM-WY9lc3YEoYt4/?limit=100&utm_campaign=pubmed-2&fc=20260502181259",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "salkoff_l_washu",
+    "name": "Lawrence Salkoff",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Salkoff L[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1D33NF0aWx5aiaCucvBR5OEm8hETeo9VaiEe3R7_m4s6uG2kSG/?limit=100&utm_campaign=pubmed-2&fc=20260502181303",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "snyder_l_washu",
+    "name": "Lawrence Snyder",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Snyder L[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1nskJOntD_Iqu24g8WZsZ4UGvSvZpwLIiwwxYJZVTHrDsVXMGy/?limit=100&utm_campaign=pubmed-2&fc=20260502181307",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "essen_dv_washu",
+    "name": "David Van Essen",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Van Essen DC[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1fOfQYMp1QUJVg9ooE0GtDdb7H2FMNU2ZtxjLMcVgz9fDwxkD6/?limit=100&utm_campaign=pubmed-2&fc=20260502201417",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "omalley_k_washu",
+    "name": "Karen O'Malley",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "\"O'Malley KL\"[au] OR OMalley KL[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/14exR3zaRr4KG1yKJLAaE4Sjz_HEmkVCMUbzeJXw1Ih2njEY9P/?limit=100&utm_campaign=pubmed-2&fc=20260502201501",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "nonet_m_washu",
+    "name": "Michael Nonet",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Nonet M[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1fmfIeN4X5Q9Hdm80C9Ruriu6-FQVCn7xc7_IPIIQtS1XiD9bf/?limit=100&utm_campaign=pubmed-2&fc=20260502181317",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "zhao_g_washu",
+    "name": "Guoyan Zhao",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Zhao G[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1xiH0Yth4GMhdkFM5FAQO1YCQrexktKUWtrSEUlL62fZGcl985/?limit=100&utm_campaign=pubmed-2&fc=20260502181320",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "burkhalter_a_washu",
+    "name": "Andreas Burkhalter",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Burkhalter A[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/10UQVR81oEgFsJchaPcZFCVn_UOKWy--P8uAyH9L0cSdPAHsw1/?limit=100&utm_campaign=pubmed-2&fc=20260502181324",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "bauernfeind_a_washu",
+    "name": "Amy Bauernfeind",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Bauernfeind A[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1l7lJQBQXfTAJkKR8orUgyvljsux6e_L8NqhkAlwa2M0W-rg73/?limit=100&utm_campaign=pubmed-2&fc=20260502181327",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "dikranian_k_washu",
+    "name": "Krikor Dikranian",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Dikranian K[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/16SqP_0CJZuAFYzuRtvfzmMhMRNdsm3eNEk0eMcD9f-bsoiw3z/?limit=100&utm_campaign=pubmed-2&fc=20260502181330",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "prufrock_k_washu",
+    "name": "Kristen Prufrock",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Prufrock K[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1XuOXqxZ-6qbZ6eYe8Vd-OeWus-ZVYyAkHb2BkMrbW5jWCcUrZ/?limit=100&utm_campaign=pubmed-2&fc=20260502181333",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "morhardt_a_washu",
+    "name": "Ashley Morhardt",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Morhardt A[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1ZqrB2Ou-U8-HhMf3CXwg4EjO388_8fLNOE6Sm0EgFjZTwY926/?limit=100&utm_campaign=pubmed-2&fc=20260502181336",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "pappas_a_washu",
+    "name": "Anthony Pappas",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Pappas A[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/14q4QWQ9WuPaq3x5topiPznPjKracajIEqbxeGlWqtjrd5nsMO/?limit=100&utm_campaign=pubmed-2&fc=20260502181343",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "chanda_b_washu",
+    "name": "Baron Chanda",
+    "institution": "Washington University in St. Louis",
+    "department": "Neuroscience",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Chanda B[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/16qoQQsc0tJCB3fuvhzDm9d-Lp_Jo16A25N01cVf61GhWduow4/?limit=100&utm_campaign=pubmed-2&fc=20260502181346",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "gereau_r_washu",
+    "name": "Robert Gereau",
+    "institution": "Washington University in St. Louis",
+    "department": "Anesthesiology",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Gereau R[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1xSjLNP-2lGNmhJahYIQDReeYbUrPej346ouoKKBLuStAfp94Z/?limit=100&utm_campaign=pubmed-2&fc=20260502181350",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "hershey_t_washu",
+    "name": "Tamara Hershey",
+    "institution": "Washington University in St. Louis",
+    "department": "Psychiatry",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Hershey T[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1VajX7313RiT9iFG5niZPwfPqp1a-CRTd10j9L03WTIv05BMS0/?limit=100&utm_campaign=pubmed-2&fc=20260502181354",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "kipnis_j_washu",
+    "name": "Jonathan Kipnis",
+    "institution": "Washington University in St. Louis",
+    "department": "Pathology and Immunology",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Kipnis J[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1ngYFTZ0OsNw0ja9nibQZpyMg3TnlQs7svarPcM4Z5BfYLR9j3/?limit=100&utm_campaign=pubmed-2&fc=20260502181357",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  },
+  {
+    "pi_id": "perlmutter_j_washu",
+    "name": "Joel Perlmutter",
+    "institution": "Washington University in St. Louis",
+    "department": "Neurology",
+    "enabled": true,
+    "sources": {
+      "pubmed_rss": {
+        "enabled": true,
+        "author_query": "Perlmutter J[au]",
+        "filters": "AND Washington University[ad]",
+        "items_displayed": 100,
+        "rss_url": "https://pubmed.ncbi.nlm.nih.gov/rss/search/1zG2_xdOOC5VXCZeWt3bJJ7gwO8ntaOcNtEKMqNBk04fLQeYUj/?limit=100&utm_campaign=pubmed-2&fc=20260502181401",
+        "last_etag": null,
+        "last_scanned": null
+      },
+      "lab_website": {
+        "enabled": false,
+        "url": null,
+        "last_crawled": null
+      },
+      "google_scholar": {
+        "enabled": false,
+        "profile_id": null
+      },
+      "orcid": {
+        "enabled": false,
+        "orcid_id": null
+      }
+    },
+    "tags": [],
+    "notes": ""
+  }
+]

@@ -1,0 +1,29 @@
+---
+alwaysApply: true
+---
+# Project Context
+You are building the Connection Maker system for Neurotech Hub at WashU.
+Always read AGENTS.md before starting any task to understand current phase and decisions.
+
+## Architecture Rules (from AGENTS.md decisions log)
+- Use SQLModel for all database models. SQLite locally, PostgreSQL on Render.
+- Ollama SDK for local LLM calls. Model: llama3.1:8b. Base URL from OLLAMA_BASE_URL env var.
+- OpenAI gpt-4o ONLY for score_relevancy, relevancy content creation and generate_newsletter tools.
+- Never hardcode secrets. All config via .env / environment variables.
+- pi_id (slug) is the stable foreign key across ALL tables. Never use numeric IDs as FK.
+- All content (RSS papers, web crawl, etc.) goes into pi_content_chunks before persona building.
+- Proceed one phase at a time, and request confirmation before moving to the next phase.
+
+## Code Style
+- Python 3.11+. Async/await throughout (FastAPI + asyncio).
+- Type hints on all function signatures.
+- Pydantic models for all API request/response bodies.
+- Return structured JSON errors with `{"error": str, "code": str}`.
+
+## File Naming
+- Snake_case for Python files. Kebab-case for config files.
+
+## After Each Task
+- Update AGENTS.md: move completed items, add any new decisions made.
+- Run `python scripts/check_parity.py` after any change to db/models.py.
+- Commit with message format: `[PhaseN] short description`.

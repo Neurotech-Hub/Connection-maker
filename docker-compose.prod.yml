@@ -1,0 +1,9 @@
+# Production override — used by Render (no hot reload, PostgreSQL, Ollama cloud)
+services:
+  api:
+    volumes: []            # no host mounts in production
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+    environment:
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL}
+      DATABASE_URL: ${DATABASE_URL}
+      FRONTEND_URL: ${FRONTEND_URL}

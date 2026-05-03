@@ -1,0 +1,68 @@
+services:
+  # ── FastAPI + Scheduler ────────────────────────────────────────────────────
+  - type: web
+    name: connection-maker-api
+    runtime: docker
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: ./api
+    plan: starter          # $7/mo — always-on, no cold starts
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: connection-maker-db
+          property: connectionString
+      - key: OLLAMA_BASE_URL
+        value: https://connection-maker-ollama.onrender.com   # update after Ollama deploy
+      - key: OLLAMA_MODEL
+        value: llama3.1:8b
+      - key: OPENAI_API_KEY
+        sync: false        # set manually in Render dashboard — never in code
+      - key: API_SECRET_KEY
+        generateValue: true
+      - key: RESEND_API_KEY
+        sync: false
+      - key: NEWSLETTER_RECIPIENTS
+        sync: false
+      - key: FRONTEND_URL
+        fromService:
+          name: connection-maker-web
+          type: web
+          property: host
+      - key: RUN_SCHEDULER
+        value: "true"
+
+  # ── Next.js Dashboard ──────────────────────────────────────────────────────
+  - type: web
+    name: connection-maker-web
+    runtime: node
+    buildCommand: cd web && npm install && npm run build
+    startCommand: cd web && node .next/standalone/server.js
+    plan: free
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        fromService:
+          name: connection-maker-api
+          type: web
+          property: host
+
+  # ── Ollama LLM Worker ─────────────────────────────────────────────────────
+  - type: web
+    name: connection-maker-ollama
+    runtime: docker
+    image:
+      url: docker.io/ollama/ollama:latest
+    plan: standard         # $25/mo — needs RAM for 8B inference
+    disk:
+      name: ollama-models
+      mountPath: /root/.ollama
+      sizeGB: 10           # llama3.1:8b ~4.7GB
+    envVars:
+      - key: OLLAMA_HOST
+        value: 0.0.0.0
+
+databases:
+  - name: connection-maker-db
+    plan: free             # 1GB PostgreSQL, no expiry
+    databaseName: connection_maker
+    user: cm_user

@@ -1,0 +1,100 @@
+{
+  "name": "Neurotech Hub at Washington University in St. Louis",
+  "short_name": "NTH",
+  "website": "https://neurotechhub.wustl.edu",
+  "hublink_website": "https://hublink.cloud",
+  "description": "The Neurotech Hub is a full-service neurotechnology fabrication and engineering center embedded at Washington University in St. Louis. We partner with neuroscience and biomedical engineering labs to design, prototype, and manufacture custom hardware, electronics, and IoT systems for neural research.",
+  "location": "Washington University in St. Louis, St. Louis, MO",
+  "collaboration_models": [
+    "Core facility membership (fee-for-service)",
+    "Hourly engineering consultation",
+    "Grant collaboration (subcontract or co-investigator)",
+    "Product development partnership",
+    "Student project mentorship"
+  ],
+  "target_domains": [
+    "neuroscience",
+    "biomedical engineering",
+    "neural interfaces",
+    "electrophysiology",
+    "implantable devices",
+    "wearable biosensors",
+    "in-vivo neural recording",
+    "brain-machine interfaces",
+    "closed-loop neuromodulation",
+    "IoT sensor systems",
+    "neural data management"
+  ],
+  "services": [
+    {
+      "name": "Flexible PCB Fabrication",
+      "description": "Custom flexible and rigid-flex printed circuit board design and fabrication for implantable and wearable neural devices. Supports high-density electrode arrays, neural amplifier boards, and custom form factors for chronic in-vivo use.",
+      "keywords": ["flexible PCB", "rigid-flex", "implantable electronics", "electrode arrays", "custom PCB", "neural recording hardware"]
+    },
+    {
+      "name": "SMD Assembly",
+      "description": "Surface-mount device (SMD) assembly and soldering for custom circuit boards. Supports small-batch prototyping through volume production. Includes reflow soldering, inspection, and functional testing.",
+      "keywords": ["SMD assembly", "surface mount", "PCB assembly", "reflow soldering", "electronics manufacturing", "prototype assembly"]
+    },
+    {
+      "name": "Biocompatible 3D Printing",
+      "description": "High-resolution 3D printing with biocompatible materials (resins, thermoplastics) at resolutions down to 25 micrometers. Ideal for cranial implant holders, electrode guide tubes, stereotaxic adapters, and custom enclosures for chronic implants.",
+      "keywords": ["biocompatible 3D printing", "high-resolution printing", "25 micron", "implant housing", "cranial implants", "stereotaxic", "chronic implant enclosures"]
+    },
+    {
+      "name": "Laser Cutting and Microfabrication",
+      "description": "Precision laser cutting of metals, polymers, and films for custom parts. Supports fabrication of electrode shanks, guide structures, and other precision components for neural probes and devices.",
+      "keywords": ["laser cutting", "microfabrication", "precision cutting", "metal fabrication", "polymer cutting", "neural probe components"]
+    },
+    {
+      "name": "Custom Electronics Prototyping",
+      "description": "Full-stack custom electronics development: from schematic design through PCB layout, firmware development, and integration testing. Specializes in low-noise neural amplifiers, wireless telemetry, power management for implantables, and embedded microcontroller systems.",
+      "keywords": ["custom electronics", "neural amplifier", "wireless telemetry", "embedded systems", "microcontroller", "firmware", "low-noise electronics", "analog front-end"]
+    },
+    {
+      "name": "Hublink IoT Platform",
+      "description": "Hublink is NTH's cloud-based IoT platform for managing sensor data from neural and behavioral experiments. Provides device provisioning, real-time data streaming, cloud storage, and web dashboards. Eliminates the need for labs to build custom data infrastructure.",
+      "keywords": ["Hublink", "IoT", "cloud platform", "sensor data", "data management", "real-time streaming", "neural data", "behavioral data", "cloud storage", "device management"]
+    },
+    {
+      "name": "Hublink Hypervisor",
+      "description": "Hublink Hypervisor is edge computing software that runs on local hardware (Raspberry Pi, NVIDIA Jetson, etc.) to coordinate multiple connected sensors, perform local preprocessing, and sync data to the Hublink cloud. Enables offline-capable, low-latency data acquisition for in-vivo experiments.",
+      "keywords": ["Hublink Hypervisor", "edge computing", "data acquisition", "Raspberry Pi", "NVIDIA Jetson", "local preprocessing", "offline capable", "multi-device coordination"]
+    }
+  ],
+  "products": [
+    {
+      "name": "Hublink",
+      "url": "https://hublink.cloud",
+      "description": "Cloud IoT platform for neural and behavioral research data management. Supports BLE, WiFi, and USB-connected sensor devices. Provides automated data pipelines, experiment metadata tracking, and secure cloud archival.",
+      "keywords": ["Hublink", "IoT platform", "BLE", "WiFi", "data pipeline", "experiment management", "cloud archival"]
+    },
+    {
+      "name": "Hublink Hypervisor",
+      "url": "https://hublink.cloud/hypervisor",
+      "description": "Edge software for coordinating multi-device sensor networks at the experiment site. Designed for chronic in-vivo experiments requiring continuous, reliable data capture.",
+      "keywords": ["Hublink Hypervisor", "edge software", "multi-device", "chronic in-vivo", "continuous recording"]
+    }
+  ],
+  "strengths": [
+    "On-site at WashU — fastest turnaround for WashU researchers",
+    "Bridging hardware and software: PCB + firmware + cloud data in one center",
+    "Biocompatibility expertise for chronic implants",
+    "High-resolution printing down to 25 micrometers",
+    "Hublink eliminates custom data infrastructure for IoT sensor experiments",
+    "End-to-end prototyping: concept to functional device",
+    "Deep familiarity with neuroscience lab workflows and regulatory constraints"
+  ],
+  "ideal_pi_profile": {
+    "description": "PIs who are best-fit NTH collaboration candidates share one or more of these characteristics:",
+    "indicators": [
+      "Building or iterating on custom implantable or wearable neural recording devices",
+      "Need rapid prototyping of bioelectronics without in-house fabrication",
+      "Running chronic in-vivo experiments requiring custom hardware and reliable data pipelines",
+      "Interested in IoT or cloud solutions for multi-animal or multi-site data collection",
+      "Hold active NIH R01, DARPA, NSF, or DOD grants (budget for fabrication services)",
+      "Located at WashU or St. Louis metro area institutions (proximity = fastest collaboration)",
+      "Working in electrophysiology, optogenetics, neural stimulation, or neurofeedback"
+    ]
+  }
+}

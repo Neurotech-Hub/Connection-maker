@@ -1,8 +1,8 @@
 # AGENTS.md — Connection Maker Shared Context
 
-> **Phase:** Step 1 — PI Persona Engine (PubMed RSS → Ollama → GPT-4o → Dashboard)  
-> **Status:** Planning complete, ready for execution  
-> **Updated:** 2026-05-02
+> **Phase:** Step 1 — PI Persona Engine (PubMed RSS → Ollama → GPT-4o → Dashboard)
+> **Status:** Local implementation complete — all 9 phases done
+> **Updated:** 2026-05-03
 
 ---
 
@@ -20,6 +20,11 @@
 | D8 | `RSS_Generator/pi_pubmed_rss.json` is PI source of truth | Already has 35 PIs with real RSS URLs |
 | D9 | Digital twin pages auto-update on cron cycle | No manual refresh needed |
 | D10 | Separate `prompts/` dir for all LLM templates | Clean separation of concerns, easy to iterate |
+| D11 | RSS ingestion + persona build are direct Python functions | Fixed pipeline, scheduler knows inputs — no MCP ceremony needed |
+| D12 | Only `score_relevancy` + `generate_newsletter` are MCP tools | LLM decides inputs/framing for strategic tasks; tool schema exposure adds value here |
+| D13 | Python 3.13 via `py` launcher (`.venv`) | System `python` is 3.10; `py` launcher resolves 3.13.5 |
+| D14 | `pi_content_chunks.metadata` renamed to `chunk_metadata` | `metadata` is reserved by SQLAlchemy DeclarativeMeta |
+| D15 | PubMed RSS fetched via curl when available (+ browser-like headers / Referer) | NIH returns HTTP 403 for Python TLS (httpx); curl matches blocked edge checks; Docker already installs curl |
 
 ---
 
@@ -58,19 +63,19 @@
 
 | Stage | Description | Status |
 |-------|-------------|--------|
-| S1.1 | Environment + repo scaffold | `[ ]` |
-| S1.2 | Data schemas + PI registry | `[ ]` |
-| S1.3 | Database layer (SQLModel) | `[ ]` |
-| S1.4 | RSS ingestion engine | `[ ]` |
-| S1.5 | Persona builder (Ollama) | `[ ]` |
-| S1.6 | Opportunity analyzer (GPT-4o) | `[ ]` |
-| S1.7 | Newsletter generator | `[ ]` |
-| S1.8 | Scheduler (cron jobs) | `[ ]` |
-| S1.9 | FastAPI backend + REST API | `[ ]` |
-| S1.10 | PI Digital Twin web dashboard | `[ ]` |
-| S1.11 | Docker + deployment config | `[ ]` |
-| S1.12 | NTH website scraper (crawl4ai) | `[ ]` |
-| S1.13 | Parity check + smoke tests | `[ ]` |
+| S1.1 | Environment + repo scaffold | `[x] Complete` |
+| S1.2 | Data schemas + PI registry | `[x] Complete` |
+| S1.3 | Database layer (SQLModel) | `[x] Complete` |
+| S1.4 | RSS ingestion engine | `[x] Complete` |
+| S1.5 | Persona builder (Ollama) | `[x] Complete` |
+| S1.6 | Opportunity analyzer (GPT-4o) | `[x] Complete` |
+| S1.7 | Newsletter generator | `[x] Complete` |
+| S1.8 | Scheduler (cron jobs) | `[x] Complete` |
+| S1.9 | FastAPI backend + REST API | `[x] Complete` |
+| S1.10 | PI Digital Twin web dashboard | `[x] Complete` |
+| S1.11 | Docker + deployment config | `[x] Complete` |
+| S1.12 | NTH website scraper (crawl4ai) | `[ ] Pending — run standalone when ready` |
+| S1.13 | Parity check + smoke tests | `[x] Complete` |
 
 ---
 
