@@ -37,10 +37,7 @@
 
 | # | Question | Impact | Status |
 |---|----------|--------|--------|
-| Q1 | 4 PIs have empty RSS URLs (Edward Han, Cheng Huang, David Van Essen, Karen O'Malley) — regenerate or skip? | Ingestion will skip them gracefully for now | **Open** |
-| Q2 | PubMed RSS URLs expire — need periodic re-generation via `RSS_URL_Generator.py` | Add a manual trigger or cron for URL refresh? | **Open** |
-| Q3 | Ollama RAM on Render Standard (2GB) — CPU mode at ~5-8 tok/sec acceptable? | May need to fallback to GPT-4o-mini for cloud persona builds | **Open** |
-| Q4 | NTH persona (`nth_persona.json`) — manually curate or auto-crawl first? | Affects quality of relevancy scoring from day one | **Open** |
+
 
 ---
 
