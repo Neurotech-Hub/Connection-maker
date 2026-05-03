@@ -168,12 +168,13 @@ async def build_pi_persona(
     cutoff_90d = datetime.utcnow() - timedelta(days=90)
     recent_chunks = [c for c in chunks if c.crawled_at and c.crawled_at >= cutoff_90d]
 
-    # Raw papers snapshot (last 25)
+    # Raw papers snapshot (last 25) — source_url carries the PubMed article link
     raw_snapshot = [
         {
             "title": c.title,
             "pubdate": c.chunk_metadata.get("pubdate"),
             "pmid": c.chunk_metadata.get("pmid"),
+            "link": c.source_url or None,
         }
         for c in chunks[:25]
     ]

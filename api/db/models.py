@@ -129,6 +129,27 @@ class CronRunLog(SQLModel, table=True):
     error_message: str | None = Field(default=None)
 
 
+# ── nth_web_pages ─────────────────────────────────────────────────────────────
+
+
+class NTHWebPage(SQLModel, table=True):
+    """
+    Cached pages from neurotechhub.wustl.edu and hublink.cloud.
+    Used to detect changes between crawl runs and update nth_persona.json.
+    """
+
+    __tablename__ = "nth_web_pages"
+
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()), primary_key=True)
+    url: str = Field(index=True, unique=True)
+    domain: str = Field(index=True)  # "neurotechhub" | "hublink"
+    title: str = Field(default="")
+    markdown: str = Field(default="")
+    content_hash: str = Field(index=True)  # SHA256 of markdown for change detection
+    last_crawled_at: datetime = Field(default_factory=datetime.utcnow)
+    last_changed_at: datetime = Field(default_factory=datetime.utcnow)
+
+
 # ── newsletters ───────────────────────────────────────────────────────────────
 
 

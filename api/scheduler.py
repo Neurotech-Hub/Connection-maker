@@ -250,6 +250,64 @@ async def weekly_newsletter() -> None:
                 await session.commit()
 
 
+# ── Job 4: Weekly NTH website scan ────────────────────────────────────────────
+
+
+async def weekly_nth_scan() -> None:
+    """
+    Deep-crawl neurotechhub.wustl.edu + hublink.cloud.
+    If any pages have changed, merge new content into nth_persona.json via Ollama.
+    Runs Sunday 9pm — 10 hours before Monday 7am relevancy scoring.
+    """
+    from api.agents.nth_scraper import crawl_nth_websites, update_nth_persona
+
+    started_at = datetime.utcnow()
+
+    async with AsyncSessionLocal() as session:
+        log = CronRunLog(
+            job_name="weekly_nth_scan",
+            started_at=started_at,
+            status=JobStatus.running.value,
+        )
+        session.add(log)
+        await session.commit()
+        await session.refresh(log)
+        log_id = log.id
+
+    error_msg: str | None = None
+    pages_changed = 0
+
+    try:
+        async with AsyncSessionLocal() as session:
+            changed_pages = await crawl_nth_websites(session)
+
+        pages_changed = len(changed_pages)
+        logger.info("weekly_nth_scan: %d pages changed", pages_changed)
+
+        if changed_pages:
+            updated = await update_nth_persona(changed_pages=changed_pages)
+            if updated:
+                logger.info("weekly_nth_scan: nth_persona.json refreshed")
+            else:
+                logger.warning("weekly_nth_scan: persona merge failed or no-op")
+
+    except Exception as exc:
+        error_msg = str(exc)
+        logger.error("weekly_nth_scan error — %s", exc)
+
+    finally:
+        async with AsyncSessionLocal() as session:
+            result = await session.exec(select(CronRunLog).where(CronRunLog.id == log_id))
+            log = result.first()
+            if log:
+                log.finished_at = datetime.utcnow()
+                log.status = JobStatus.failed.value if error_msg else JobStatus.success.value
+                log.pis_processed = pages_changed
+                log.error_message = error_msg
+                session.add(log)
+                await session.commit()
+
+
 # ── Scheduler factory ──────────────────────────────────────────────────────────
 
 
@@ -272,6 +330,12 @@ def create_scheduler() -> AsyncIOScheduler:
         weekly_newsletter,
         CronTrigger(day_of_week="mon", hour=8, minute=0),
         id="weekly_newsletter",
+        replace_existing=True,
+    )
+    scheduler.add_job(
+        weekly_nth_scan,
+        CronTrigger(day_of_week="sun", hour=21, minute=0),
+        id="weekly_nth_scan",
         replace_existing=True,
     )
 

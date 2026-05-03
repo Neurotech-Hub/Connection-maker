@@ -350,6 +350,15 @@ async def trigger_newsletter() -> JobResponse:
     return JobResponse(job_id=job_id, message="weekly_newsletter started")
 
 
+@app.post("/api/run/nth-scan", dependencies=[Depends(verify_api_key)])
+async def trigger_nth_scan() -> JobResponse:
+    import asyncio
+    from api.scheduler import weekly_nth_scan
+    job_id = str(uuid.uuid4())
+    asyncio.create_task(weekly_nth_scan())
+    return JobResponse(job_id=job_id, message="weekly_nth_scan started")
+
+
 @app.get("/api/jobs/{job_id}")
 async def get_job(job_id: str, session: AsyncSession = Depends(get_session)):
     # Jobs don't have a UUID from cron_run_log (we create a transient job_id for tracking)

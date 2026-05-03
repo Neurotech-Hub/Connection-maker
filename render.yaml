@@ -46,20 +46,28 @@ services:
           type: web
           property: host
 
-  # ── Ollama LLM Worker ─────────────────────────────────────────────────────
+# ── Ollama LLM Worker (GPU Enabled) ──────────────────────────────────────────
   - type: web
     name: connection-maker-ollama
     runtime: docker
     image:
       url: docker.io/ollama/ollama:latest
-    plan: standard         # $25/mo — needs RAM for 8B inference
+    # 1. Change plan to one that supports GPU (e.g., pro, or custom)
+    plan: pro 
+    # 2. Add the gpu field (availability varies by region)
+    gpu: 1
     disk:
       name: ollama-models
       mountPath: /root/.ollama
-      sizeGB: 10           # llama3.1:8b ~4.7GB
+      sizeGB: 10
     envVars:
       - key: OLLAMA_HOST
         value: 0.0.0.0
+      # 3. Add these to optimize for 8GB VRAM (Render GPUs are typically 16GB+)
+      - key: OLLAMA_MAX_LOADED_MODELS
+        value: "1"
+      - key: OLLAMA_NUM_PARALLEL
+        value: "1"
 
 databases:
   - name: connection-maker-db

@@ -1,8 +1,8 @@
 # AGENTS.md — Connection Maker Shared Context
 
 > **Phase:** Step 1 — PI Persona Engine (PubMed RSS → Ollama → GPT-4o → Dashboard)
-> **Status:** Local implementation complete — all 9 phases done
-> **Updated:** 2026-05-02
+> **Status:** Local implementation complete — S1.14 + S1.15 also complete
+> **Updated:** 2026-05-03
 
 ---
 
@@ -26,6 +26,9 @@
 | D14 | `pi_content_chunks.metadata` renamed to `chunk_metadata` | `metadata` is reserved by SQLAlchemy DeclarativeMeta |
 | D15 | PubMed RSS fetched via curl when available (+ browser-like headers / Referer) | NIH returns HTTP 403 for Python TLS (httpx); curl matches blocked edge checks; Docker already installs curl |
 | D16 | `scripts/check_parity.py` RSS check uses `_pubmed_http_get` | Same as ingestion — bare httpx got 403 and 0 entries for first registry PI (Linda J. Richards) |
+| D17 | NTH persona auto-updates via crawl4ai scraper on cron | Keeps `nth_persona.json` fresh — scraper diffs new info against existing and appends only net-new content |
+| D18 | `pi_content_chunks.source_url` stores PubMed article hyperlink | Enables clickable publication links on digital twin pages; stored per chunk at ingestion time |
+| D19 | `RSS_Generator/` moved to `scripts/rss_generator/` | Root-level tooling dirs are not ideal; all scripts live under `scripts/` |
 
 ---
 
@@ -47,16 +50,20 @@
 | `AGENTS.md` | This file — shared agent context and coordination |
 | `Brain-Storming/Step_1_pubmed-rss-render-ollama-plan.md` | Full execution-ready plan for Step 1 |
 | `.cursor/rules/baserules.mdc` | Cursor agent rules (always applied) |
-| `RSS_Generator/pi_pubmed_rss.json` | Source of truth: 35 PIs with RSS URLs |
+| `scripts/rss_generator/pi_pubmed_rss.json` | Source of truth: 35 PIs with RSS URLs |
+| `scripts/rss_generator/RSS_URL_Generator.py` | Selenium script to regenerate PubMed RSS URLs |
 | `api/db/models.py` | SQLModel table definitions |
 | `api/prompts/` | All 4 LLM prompt templates |
 | `api/agents/` | Agent tool implementations (ingestion, persona, relevancy, newsletter) |
 | `api/main.py` | FastAPI app + REST API routes |
-| `api/scheduler.py` | APScheduler cron jobs (daily scan, weekly score, weekly newsletter) |
+| `api/scheduler.py` | APScheduler cron jobs (daily scan, weekly score, weekly newsletter, weekly NTH scan) |
 | `data/pi_pubmed_rss.json` | Runtime PI registry (copied + enriched from RSS_Generator) |
 | `data/nth_persona.json` | NTH identity card for relevancy matching |
-| `web/src/app/pi/[pi_id]/page.tsx` | Digital twin detail page |
+| `web/app/pi/[pi_id]/page.tsx` | Digital twin detail page — renders clickable publication links |
 | `scripts/check_parity.py` | Pre-deploy smoke test |
+| `api/agents/nth_scraper.py` | NTH website crawler (crawl4ai BFS) + Ollama merge into nth_persona.json |
+| `api/prompts/nth_persona.py` | Merge-preserve prompt template for NTH persona updates |
+| `data/nth_persona_backups/` | Auto-created timestamped backups of nth_persona.json (last 10 kept) |
 
 ---
 
@@ -77,6 +84,8 @@
 | S1.11 | Docker + deployment config | `[x] Complete` |
 | S1.12 | NTH website scraper (crawl4ai) | `[ ] Pending — run standalone when ready` |
 | S1.13 | Parity check + smoke tests | `[x] Complete` |
+| S1.14 | NTH persona auto-update (cron scraper) | `[x] Complete` |
+| S1.15 | Publication hyperlinks in PI digital twin UI | `[x] Complete` |
 
 ---
 
@@ -94,3 +103,5 @@
 ## Known Constraints
 
 - **PubMed RSS rate limit:** 1-second delay between requests.
+- **NTH scraper:** crawl4ai deep-crawl of neurotechhub.wustl.edu + hublink.cloud; diff against existing `nth_persona.json` to append only new info.
+- **Publication URLs:** PubMed RSS entries include `<link>` elements with direct article URLs — extract at ingestion time into `source_url` field.

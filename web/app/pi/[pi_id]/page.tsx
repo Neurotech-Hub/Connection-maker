@@ -213,13 +213,43 @@ export default async function PIDetailPage({
       {/* Recent Papers */}
       {persona.raw_papers_snapshot.length > 0 && (
         <Section title="Recent Publications">
-          <ul className="space-y-2">
+          <ul className="space-y-3">
             {persona.raw_papers_snapshot.map((p, i) => (
               <li key={i} className="text-sm">
-                <p className="text-gray-300">{p.title}</p>
+                {p.link ? (
+                  <a
+                    href={p.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium leading-snug text-[#c7d2fe] transition-colors hover:text-[#818cf8]"
+                  >
+                    {p.title}
+                    <span className="ml-1 text-xs opacity-50">↗</span>
+                  </a>
+                ) : (
+                  <span className="text-gray-300 leading-snug">{p.title}</span>
+                )}
                 {p.pubdate && (
                   <p className="text-xs mt-0.5" style={{ color: "var(--muted)" }}>
-                    {p.pubdate}{p.pmid && ` · PMID: ${p.pmid}`}
+                    {p.pubdate}
+                    {p.pmid && (
+                      <>
+                        {" · "}
+                        {p.link ? (
+                          <a
+                            href={p.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:underline"
+                            style={{ color: "var(--muted)" }}
+                          >
+                            PMID: {p.pmid}
+                          </a>
+                        ) : (
+                          <span>PMID: {p.pmid}</span>
+                        )}
+                      </>
+                    )}
                   </p>
                 )}
               </li>

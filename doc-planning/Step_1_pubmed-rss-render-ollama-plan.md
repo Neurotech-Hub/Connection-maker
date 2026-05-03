@@ -3,6 +3,15 @@
 
 ---
 
+### Changelog
+
+| Date | Notes |
+|------|-------|
+| 2026-05-02 | Initial plan created — 9 phases, all prompt templates, Docker + Render deployment |
+| 2026-05-02 23:28 CST | **Amendments:** (1) NTH persona auto-update via crawl4ai scraper on every cron cycle — diffs new content against existing `nth_persona.json`. (2) Publication hyperlinks — `source_url` field in `pi_content_chunks` stores PubMed article URLs, surfaced as clickable links in digital twin UI. See AGENTS.md D17–D19 and stages S1.14–S1.15. |
+
+---
+
 ## Overview
 
 This document is a complete, prompt-ready engineering blueprint for building the Connection Maker system locally with Docker Compose, then deploying identically to Render. Every section is structured as a self-contained prompt block you can hand directly to an AI coding agent (Cursor, Claude Code, Copilot, etc.) for execution.
