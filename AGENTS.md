@@ -2,7 +2,7 @@
 
 > **Phase:** Step 1 — PI Persona Engine (PubMed RSS → Ollama → GPT-4o → Dashboard)
 > **Status:** Local implementation complete — all 9 phases done
-> **Updated:** 2026-05-03
+> **Updated:** 2026-05-02
 
 ---
 
@@ -25,6 +25,7 @@
 | D13 | Python 3.13 via `py` launcher (`.venv`) | System `python` is 3.10; `py` launcher resolves 3.13.5 |
 | D14 | `pi_content_chunks.metadata` renamed to `chunk_metadata` | `metadata` is reserved by SQLAlchemy DeclarativeMeta |
 | D15 | PubMed RSS fetched via curl when available (+ browser-like headers / Referer) | NIH returns HTTP 403 for Python TLS (httpx); curl matches blocked edge checks; Docker already installs curl |
+| D16 | `scripts/check_parity.py` RSS check uses `_pubmed_http_get` | Same as ingestion — bare httpx got 403 and 0 entries for first registry PI (Linda J. Richards) |
 
 ---
 

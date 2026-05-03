@@ -94,12 +94,16 @@ async def check_rss_feed() -> None:
         return
 
     test_pi = enabled[0]
-    import httpx
+    import feedparser
+    from api.agents.ingestion import _PUBMED_RSS_HEADERS, _pubmed_http_get
+
+    rss_url = test_pi["sources"]["pubmed_rss"]["rss_url"]
     try:
-        async with httpx.AsyncClient(timeout=15.0) as client:
-            resp = await client.get(test_pi["sources"]["pubmed_rss"]["rss_url"])
-        import feedparser
-        feed = feedparser.parse(resp.text)
+        status, body_text, _ = await _pubmed_http_get(rss_url, dict(_PUBMED_RSS_HEADERS))
+        if status >= 400:
+            record("RSS Feed", FAIL, f"{test_pi['name']}: HTTP {status} (use curl path like ingestion)")
+            return
+        feed = feedparser.parse(body_text)
         count = len(feed.entries)
         record("RSS Feed", PASS if count > 0 else FAIL,
                f"{test_pi['name']}: {count} papers returned")
