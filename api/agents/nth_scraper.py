@@ -16,6 +16,7 @@ import hashlib
 import json
 import logging
 import os
+import sys
 import tempfile
 from datetime import datetime
 from pathlib import Path
@@ -130,6 +131,16 @@ async def crawl_nth_websites(session: AsyncSession) -> list[dict]:
         List of {"url": str, "title": str, "markdown": str} for changed pages.
         Empty list if nothing changed.
     """
+    # crawl4ai / Rich emit UTF-8; Windows consoles default to cp1252 → UnicodeEncodeError
+    if sys.platform == "win32":
+        try:
+            if hasattr(sys.stdout, "reconfigure"):
+                sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+            if hasattr(sys.stderr, "reconfigure"):
+                sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+        except (OSError, ValueError):
+            pass
+
     from crawl4ai import AsyncWebCrawler, CrawlerRunConfig, CacheMode
     from crawl4ai.deep_crawling import BFSDeepCrawlStrategy
     from crawl4ai.content_filter_strategy import PruningContentFilter

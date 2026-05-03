@@ -29,6 +29,7 @@
 | D17 | NTH persona auto-updates via crawl4ai scraper on cron | Keeps `nth_persona.json` fresh — scraper diffs new info against existing and appends only net-new content |
 | D18 | `pi_content_chunks.source_url` stores PubMed article hyperlink | Enables clickable publication links on digital twin pages; stored per chunk at ingestion time |
 | D19 | `RSS_Generator/` moved to `scripts/rss_generator/` | Root-level tooling dirs are not ideal; all scripts live under `scripts/` |
+| D20 | Windows: UTF-8 `stdout`/`stderr` before crawl4ai | Rich/crawl4ai log arrows (`→`) raise `UnicodeEncodeError` on cp1252 consoles; reconfigure avoids scraper crashes locally |
 
 ---
 
@@ -61,6 +62,7 @@
 | `data/nth_persona.json` | NTH identity card for relevancy matching |
 | `web/app/pi/[pi_id]/page.tsx` | Digital twin detail page — renders clickable publication links |
 | `scripts/check_parity.py` | Pre-deploy smoke test |
+| `scripts/test_nth_scraper.py` | Manual NTH crawl (optional `--merge` into `nth_persona.json`) |
 | `api/agents/nth_scraper.py` | NTH website crawler (crawl4ai BFS) + Ollama merge into nth_persona.json |
 | `api/prompts/nth_persona.py` | Merge-preserve prompt template for NTH persona updates |
 | `data/nth_persona_backups/` | Auto-created timestamped backups of nth_persona.json (last 10 kept) |
@@ -82,7 +84,7 @@
 | S1.9 | FastAPI backend + REST API | `[x] Complete` |
 | S1.10 | PI Digital Twin web dashboard | `[x] Complete` |
 | S1.11 | Docker + deployment config | `[x] Complete` |
-| S1.12 | NTH website scraper (crawl4ai) | `[ ] Pending — run standalone when ready` |
+| S1.12 | NTH website scraper (crawl4ai) | `[x] Complete` — `scripts/test_nth_scraper.py` |
 | S1.13 | Parity check + smoke tests | `[x] Complete` |
 | S1.14 | NTH persona auto-update (cron scraper) | `[x] Complete` |
 | S1.15 | Publication hyperlinks in PI digital twin UI | `[x] Complete` |
